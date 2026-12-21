@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>バンクーバー留学のしおり</title>
-<meta name="claude:search" content="家族向けの短期語学留学のしおり。出発までの日数、準備の進み具合、フライトを含む日程、入国に必要な電子渡航認証の申請方法、費用と支払い方法、緊急時の連絡先と参考リンクを一枚にまとめたページ。山と海の街並みのイラストが入った、スマホで読みやすい案内ページ。">
+<meta name="claude:search" content="家族向けの短期語学留学のしおり。出発までの日数、準備の進み具合、フライトを含む日程、わかりやすいフライト案内、費用と支払い方法、緊急時の連絡先と参考リンクを一枚にまとめたページ。山と海の街並みのイラストが入った、スマホで読みやすい案内ページ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -66,6 +66,20 @@ nav a:hover,nav a:focus-visible{background:var(--bg);outline:none}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:13px;color:var(--sub);font-weight:700}
+.trips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.trip{background:var(--card);border-radius:16px;padding:18px}
+.th{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:12px}
+.th b{font-size:22px;font-weight:900}.th span{color:var(--sub)}
+.leg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:start;background:var(--bg);border-radius:12px;padding:14px}
+.leg .pt:last-child{text-align:right}
+.tm{font-size:clamp(28px,5vw,38px);font-weight:900;line-height:1.1}
+.hl .tm{color:var(--red)}
+.ap{font-weight:700;font-size:15px}.jp{color:var(--sub);font-size:13px}
+.mid{align-self:center;text-align:center;font-size:13px;color:var(--sub);min-width:84px}
+.mid::before{content:"→";display:block;font-size:26px;font-weight:900;line-height:1;color:var(--red);border-bottom:2px dashed var(--line);padding-bottom:4px;margin-bottom:4px}
+@media(max-width:480px){.leg{grid-template-columns:minmax(0,1fr)}.leg .pt:last-child{text-align:left}.mid{text-align:left}.mid::before{content:"↓";border:0}}
+.wait{margin:10px 0;padding:8px 12px;border-left:4px solid var(--red);font-weight:700;font-size:15px}
+.note{margin:12px 0 0;font-size:15px;color:var(--sub)}
 /* contacts */
 .alert{background:var(--red);color:#fff;border-radius:16px;padding:20px 22px;margin-bottom:18px}
 .alert h3{font-size:21px;margin-bottom:6px}.alert p{margin:4px 0}
@@ -130,11 +144,11 @@ footer{background:var(--sky);font-size:14px;color:var(--sub)}
 </svg>
 </div>
 </div>
-<p class="upd wrap">最終更新:2026年12月21日(フライトとeTAを追加)</p>
+<p class="upd wrap">最終更新:2026年12月21日</p>
 </header>
 
 <nav class="scroll" aria-label="もくじ">
-<a href="#now">いまの準備</a><a href="#schedule">スケジュール</a><a href="#eta">eTA</a><a href="#money">お金のこと</a><a href="#study">研修の中身</a><a href="#contact">連絡先・緊急時</a><a href="#refs">参考資料</a>
+<a href="#now">いまの準備</a><a href="#schedule">スケジュール</a><a href="#flight">フライト</a><a href="#money">お金のこと</a><a href="#study">研修の中身</a><a href="#contact">連絡先・緊急時</a><a href="#refs">参考資料</a>
 </nav>
 
 <section class="band" id="now">
@@ -160,27 +174,35 @@ footer{background:var(--sky);font-size:14px;color:var(--sub)}
 </div>
 </section>
 
-<section class="band" id="eta">
-<div class="wrap split">
-<div>
-<h2>カナダに入るにはeTAが必要</h2>
-<p class="lead">6か月未満の滞在なので、ビザではなく電子渡航認証(eTA)で入国します。</p>
-<div class="pay">
-<h3>いつまでに</h3>
-<div class="big">1月24日(日)までに大学へ報告</div>
-<p>出発の2週間前が報告の期限です。早めに申請します。</p>
+<section class="band" id="flight">
+<div class="wrap">
+<h2>フライト</h2>
+<p class="lead">時刻は現地時間。お母さん向けに日本時間も並べています。便名はLINEで伝えます。</p>
+<div class="trips">
+<div class="trip">
+<div class="th"><b>行き</b><span>2/7(日) ZIPAIR 直行便</span></div>
+<div class="leg">
+<div class="pt"><div class="tm">16:00</div><div class="ap">成田空港 第1ターミナル</div><div class="jp">2/7(日)</div></div>
+<div class="mid"><span>約9時間40分</span></div>
+<div class="pt"><div class="tm">8:40</div><div class="ap">バンクーバー空港</div><div class="jp">2/7(日) 現地 / 日本時間 2/8(月) 1:40</div></div>
 </div>
+<p class="note">日付変更線を越えるので、出発した日の朝に着きます。機内食はないので、食べ物は空港で買うか機内で注文します。</p>
 </div>
-<div>
-<h3 style="font-size:20px;margin-bottom:8px">申請のしかた</h3>
-<ol class="tl" style="margin-top:12px">
-<li><div class="d">カナダ政府の公式サイトから申請</div><p>手数料は7カナダドル。検索で出てくる代行サイトは高い手数料を取るので使いません。</p></li>
-<li><div class="d">用意するもの</div><p>パスポート、クレジットカード(またはデビットカード)、メールアドレス。</p></li>
-<li><div class="d">結果はメールで届く</div><p>たいていは数分で認められます。追加の書類を求められて数日かかることもあります。</p></li>
-<li><div class="d">eTAはパスポートにひもづく</div><p>有効期間は最長5年。パスポートを新しくすると取り直しになります。申請したのと同じパスポートで出発します。</p></li>
-<li><div class="d">大学に報告</div><p>Google Classroomから「ビザ取得状況報告」を出します。</p></li>
-</ol>
-<p><a href="https://www.canada.ca/ja/immigration-refugees-citizenship/services/visit-canada/eta.html">カナダ政府のeTA公式ページ(日本語)</a></p>
+<div class="trip">
+<div class="th"><b>帰り</b><span>3/14(日) トリニティ航空 ソウル乗り継ぎ</span></div>
+<div class="leg">
+<div class="pt"><div class="tm">1:15</div><div class="ap">バンクーバー空港</div><div class="jp">3/14(日) 現地 / 日本時間 3/14(日) 18:15</div></div>
+<div class="mid"><span>約11時間15分</span></div>
+<div class="pt"><div class="tm">5:30</div><div class="ap">ソウル 仁川空港 第1ターミナル</div><div class="jp">3/15(月) 日本と同じ時刻</div></div>
+</div>
+<div class="wait">仁川で4時間50分の乗り継ぎ。荷物は成田まで預けたまま</div>
+<div class="leg">
+<div class="pt"><div class="tm">10:20</div><div class="ap">ソウル 仁川空港 第1ターミナル</div><div class="jp">3/15(月)</div></div>
+<div class="mid"><span>約2時間30分</span></div>
+<div class="pt hl"><div class="tm">12:50</div><div class="ap">成田空港 第2ターミナル</div><div class="jp">3/15(月)</div></div>
+</div>
+<p class="note">深夜1:15発なので、3/13(土)の夜にホームステイ先を出て空港へ向かいます。帰りは行きと違う<b>第2ターミナル</b>に着きます。機内食はありません。</p>
+</div>
 </div>
 </div>
 </section>
@@ -231,7 +253,6 @@ footer{background:var(--sky);font-size:14px;color:var(--sub)}
 <div class="cards" id="contacts"></div>
 <div class="cards" style="margin-top:12px">
 <div class="c"><h3>滞在先(ホームステイ)</h3><p>1/31ごろ決まります。</p><p class="w">住所と電話番号は、このページには載せずにLINEで伝えます。</p></div>
-<div class="c"><h3>フライト</h3><p>行き:2/7(日) 16:00 成田T1 → 8:40 バンクーバー(ZIPAIR・直行)</p><p>帰り:3/14(日) 1:15 バンクーバー → ソウル乗り継ぎ → 3/15(月) 12:50 成田T2(トリニティ航空)</p><p class="w">時刻はどれも現地時間です。便名はLINEで伝えます。</p></div>
 <div class="c"><h3>現地での真凜の連絡手段</h3><p><span class="blank">未記入</span></p><p class="w">SIMかWi-Fiを用意して、メールをいつでも見られるようにします。</p></div>
 </div>
 </div>
@@ -275,13 +296,14 @@ const tasks=[
 ["check","大学指定の保険・TSSへの加入","立教ほけんプラザで手続き(期限12/18)"],
 ["done","航空券","ZIPAIR(行き)とトリニティ航空(帰り)で予約済み"],
 ["check","現地の通信手段(SIM・Wi-Fi)","自分で手配。大学への報告が必要"],
-["todo","カナダの電子渡航認証(eTA)","公式サイトで申請し、1/24までに大学へ報告"]
+["todo","カナダの電子渡航認証(eTA)","年内にカナダ政府の公式サイトで申請(7カナダドル)。たいてい数分で許可されます"]
 ];
 const L={done:"済み",todo:"これから",check:"確認中"};
 document.getElementById("tasks").innerHTML=tasks.map(([s,t,d])=>`<div class="st"><span class="tag ${s}">${L[s]}</span><b>${t}</b><span>${d}</span></div>`).join("");
 
 const before=[
 ["2026-12-18","保険・通信手段・渡航情報の報告の期限",""],
+["2026-12-31","カナダの電子渡航認証(eTA)を取る","今年中に。公式サイトから申請し、許可はメールで届きます",1],
 ["2027-01-08","危機管理の説明会(オンライン)","19:00〜20:30"],
 ["2027-01-09","研修費用の支払い期限","EFアプリでカード払い",1],
 ["2027-01-13","第2回合同説明会(オンライン)","12:35〜13:15"],
